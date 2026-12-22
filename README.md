@@ -206,6 +206,8 @@ http://127.0.0.1:8766/api/health
 
 ## Geliştirici / Ders Bilgileri
 
-- **Öğrenci:** `[Adınız Soyadınız]`
-- **Öğrenci No:** `[Öğrenci Numaranız]`
-- **Ders:** `[Ders Adı]`
+## Geliştiriciler / Ders Bilgileri
+
+- **Öğrenciler:**
+  - Irmak ... (`Öğrenci No`) — [@mirmaaak](https://github.com/mirmaak)
+  - Arkadaşının Adı Soyadı (`Öğrenci No`) — [@eylemkabakk](https://github.com/eylemkabakk)
