@@ -1,0 +1,5 @@
+# Bu dosyayi 'config.properties' olarak kopyalayip kendi MySQL bilgilerinizi girin.
+# config.properties dosyasi .gitignore icindedir, GitHub'a yuklenmez.
+db.url=jdbc:mysql://localhost:3306/dogunun_kizlari?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Europe/Istanbul&characterEncoding=UTF-8
+db.user=root
+db.password=SIFRENIZI_BURAYA_YAZIN
